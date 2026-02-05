@@ -42,18 +42,15 @@
     margin-bottom: 150px;
 }
 
-/* --- Asosiy o'zgarishlar (widthni moslashuvchan qilish) --- */
 .card1, .card2 {
-    background-size: cover; /* Fon rasmi to'liq sig'ishi uchun */
+    background-size: cover; 
     background-position: center;
-    max-width: 682px; /* Maksimal kenglik */
-    width: 100%;     /* Ekran kichrayganda o'zi qisqaradi */
-    border-radius: 30px; /* Ikkala kartaga ham radius berish tavsiya etiladi */
+    max-width: 682px;
+    width: 100%;   
+    border-radius: 30px;
 }
 
-/* --- Media Queries --- */
 
-/* Planshetlar uchun (max-width: 1200px) */
 @media (max-width: 1200px) {
     .sec2 {
         padding: 0 20px;
@@ -63,22 +60,21 @@
     }
 }
 
-/* Mobil telefonlar uchun (max-width: 768px) */
 @media (max-width: 768px) {
     .sec2 {
-        flex-direction: column; /* Kartalarni ustma-ust qo'yish */
+        flex-direction: column;
         align-items: center;
         gap: 30px;
     }
 
     .card1, .card2 {
-        height: 300px; /* Balandlikni biroz kamaytiramiz */
-        padding-left: 30px; /* Chap bo'shliqni mobilga moslash */
+        height: 300px; 
+        padding-left: 30px; 
     }
 
     .card1 h2, .card2 h2 {
         font-size: 24px;
-        padding-top: 60px; /* Yuqoridan bo'shliqni kamaytiramiz */
+        padding-top: 60px;
     }
 
     .card1 h1, .card2 h1 {
@@ -86,7 +82,6 @@
     }
 }
 
-/* Kichik mobil telefonlar uchun (max-width: 480px) */
 @media (max-width: 480px) {
     .card1, .card2 {
         height: 250px;

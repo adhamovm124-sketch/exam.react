@@ -12,7 +12,7 @@ const products = [
     oldPrice: "$20.00",
     price: "$11.00",
     tag: "Vegetable",
-    img: "img",
+    img: img  ,
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const products = [
     oldPrice: "$20.00",
     price: "$12.00",
     tag: "Vegetable",
-    img: "img2",
+    img: img2,
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ const products = [
     oldPrice: "$20.00",
     price: "$17.00",
     tag: "Vegetable",
-    img: "img3",
+    img: img3,
   },
   {
     id: 4,
@@ -36,7 +36,7 @@ const products = [
     oldPrice: "$20.00",
     price: "$17.00",
     tag: "Vegetable",
-    img: "img4",
+    img: img4,
   },
 ];
 
@@ -59,7 +59,7 @@ const Section6 = () => {
             <div key={item.id} className="offer-card">
               <span className="offer-tag">{item.tag}</span>
               <div className="offer-img-box">
-                <img src={img} alt={item.name} />
+                <img src={item.img} alt={item.name} />
               </div>
               <div className="offer-details">
                 <h4 className="product-name">{item.name}</h4>

@@ -20,7 +20,7 @@ const Section9 = () => {
                         <div className="date-badge">25 <br /> Nov</div>
                     </div>
                     <div className="card-body">
-                        <p className="author"><User size={14} color="#EFD372" fill="#EFD372" /> By Rachi Card</p>
+                        <p className="author"><User size={16} color="#EFD372" fill="#EFD372" /> By Rachi Card</p>
                         <h3 className="title">The Benefits of Vitamin D & How to Get It</h3>
                         <p className="desc">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
                         <button className="read-more">Read More <div className="icon-circle-small"><MoveRight size={12} /></div></button>
@@ -32,7 +32,7 @@ const Section9 = () => {
                         <div className="date-badge">25 <br /> Nov</div>
                     </div>
                     <div className="card-body">
-                        <p className="author"><User size={14} color="#EFD372" fill="#EFD372" /> By Rachi Card</p>
+                        <p className="author"><User size={16} color="#EFD372" fill="#EFD372" /> By Rachi Card</p>
                         <h3 className="title">Our Favourite Summertime Tomato</h3>
                         <p className="desc">Simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
                         <button className="read-more">Read More <div className="icon-circle-small"><MoveRight size={12} /></div></button>

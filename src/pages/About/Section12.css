@@ -1,0 +1,141 @@
+.sec12{
+    display: flex;
+    align-items: center;
+
+}
+.sec12 img{
+    width: 55%;
+}
+.traktor{
+    display: flex;
+    align-items: center;
+    width: 300px;
+}
+.zavod{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.traktor img{
+    width: 20%;
+}
+.zavod img{
+    width: 20%;
+}
+.sec12icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.traktor h2{
+    color: #274C5B;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 20px;
+}
+.zavod h2{
+    color: #274C5B;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 20px;
+}
+.sec12 p{
+    color: #274C5B;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.sec12 h1{
+    color: #274C5B;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: -10px;
+    line-height: 100%;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+.sec12 i{
+    color: #7EB693;
+    font-size: 32px;
+    font-weight: 400;
+}
+.explore-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #274C5B;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-top: 50px;
+    border: none;
+}
+
+@media (max-width: 1100px) {
+    .sec12 {
+        padding: 40px 5%;
+        gap: 30px;
+    }
+    .sec12 img {
+        width: 50%;
+    }
+    .sec12 h1 {
+        font-size: 28px;
+    }
+    .sec12 p br {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .sec12 {
+        flex-direction: column;
+        text-align: center;
+    }
+    .sec12 img {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+    .sec12text {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .sec12icons {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+@media (max-width: 650px) {
+    .sec12 img {
+        width: 100%;
+    }
+    .sec12icons {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .traktor, .zavod {
+        width: 20%;
+        justify-content: center;
+    }
+    .traktor h2, .zavod h2 {
+        text-align: left;
+        font-size: 18px;
+    }
+    .explore-button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 450px) {
+    .sec12 h1 {
+        font-size: 24px;
+    }
+    .sec12 p {
+        font-size: 16px;
+    }
+}

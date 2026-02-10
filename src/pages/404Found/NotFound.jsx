@@ -1,12 +1,14 @@
 import React from 'react';
 import './NotFound.css';
 import a10 from '../../assets/a10.png'
+import Footer from '../Home/Footer';
 const NotFound = () => {
     const handleGoHome = () => {
         window.location.href = '/';
     };
 
     return (
+       <>
         <div className="notfound-container">
             <div className="notfound-content">
 
@@ -27,6 +29,7 @@ const NotFound = () => {
 
             </div>
         </div>
+            <Footer /></>
     );
 };
 

@@ -6,8 +6,8 @@ import './Section21.css';
 const Section21 = () => {
     const [formData, setFormData] = useState({});
 
-    const botToken = "8481072431:AAHUQjU2ZNd2b9MiuV1olxhRtAJha5lrGi4";
-    const chatId = "6205699347";
+    const botToken = "8515392456:AAE3PonYDk56tSRWk5cx6d7g9aUwHPFcXGc";
+    const chatId = "8101565465";
 
     const handleSubmit = async (e) => {
         e.preventDefault();
